@@ -1,4 +1,4 @@
-[junipers_hair]
+[jb_junipers_hair]
 refresh = "3m"
 requires = [
 	{ npc = "valen" },
@@ -9,11 +9,11 @@ portrait = "think"
 local = "Juniper's hair is quite lovely."
 next = "1"
 
-[junipers_hair.1]
+[jb_junipers_hair.1]
 portrait = "think_blush"
 local = "I wonder how long it takes her to care for it."
 
-[juniper_laugh]
+[jb_juniper_laugh]
 refresh = "3m"
 requires = [
 	{ npc = "valen" },
@@ -25,12 +25,12 @@ effect  = "sweat"
 local = "Juniper has an unusual laugh."
 next = "1"
 
-[juniper_laugh.1]
+[jb_juniper_laugh.1]
 portrait = "think_blush"
 effect = "sweat"
 local = "Not unpleasant. Just... difficult to ignore."
 
-[junipers_makeup]
+[jb_junipers_makeup]
 refresh = "3m"
 requires = [
 	{ npc = "valen" },
@@ -41,11 +41,11 @@ portrait = "think"
 local = "I'm not usually one for much makeup, but I think Juniper's is quite well done."
 next = "1"
 
-[junipers_makeup.1]
+[jb_junipers_makeup.1]
 portrait = "think_blush"
 local = "It really makes her eyes stand out."
 
-[juniper_modesty]
+[jb_juniper_modesty]
 refresh = "3m"
 requires = [
 	{ npc = "valen" },
@@ -57,6 +57,6 @@ portrait = "think"
 local = "Juniper certainly doesn't seem troubled by modesty."
 next = "1"
 
-[juniper_modesty.1]
+[jb_juniper_modesty.1]
 portrait = "think_blush"
 local = "Not that I have any objection to her attire."

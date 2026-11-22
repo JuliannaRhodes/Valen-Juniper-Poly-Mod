@@ -1,4 +1,4 @@
-[ari_birthday_valen_spouse]
+[jb_ari_birthday_valen_spouse]
 priority = "max"
 refresh = "3m"
 requires = [
@@ -18,10 +18,10 @@ actions = [
 	{ item = "sushi_platter" },
 ]
 portrait = "happy_blush"
-local = "Happy Birthday, [Ari]!"
+local = "Happy Birthday, [jb_ari]!"
 next = "1"
 
-[ari_birthday_valen_spouse.1]
+[jb_ari_birthday_valen_spouse.1]
 portrait = "think_blush"
 local = "I put together this =Sushi Platter= for you, I hope you enjoy it."
 next = [
@@ -30,26 +30,26 @@ next = [
     { target = "2", requires = [] }
 ]
 
-[ari_birthday_valen_spouse.2]
+[jb_ari_birthday_valen_spouse.2]
 portrait = "caring_special"
 local = "Let me know what else you'd like to do today!"
 
-[ari_birthday_valen_spouse.vj8h]
+[jb_ari_birthday_valen_spouse.vj8h]
 portrait = "happy_blush"
 effect = "drop"
 local = "I may have been a little ambitious with the portions..."
 next = "vj8h_1"
 
-[ari_birthday_valen_spouse.vj8h_1]
+[jb_ari_birthday_valen_spouse.vj8h_1]
 portrait = "caring_brows_special"
 local = "But...I was thinking we could spend the day together. You, me, and Juniper, if she's free."
 next = "vj8h_2"
 
-[ari_birthday_valen_spouse.vj8h_2]
+[jb_ari_birthday_valen_spouse.vj8h_2]
 portrait = "happy_blush"
 local = "I mean, as long as I get to spend the day with you, I'm happy."
 next = "vj8h_3"
 
-[ari_birthday_valen_spouse.vj8h_3]
+[jb_ari_birthday_valen_spouse.vj8h_3]
 portrait = "flirty_wink"
 local = "Although today is not about me so, what would you like to do, dearest? Let me spoil you."

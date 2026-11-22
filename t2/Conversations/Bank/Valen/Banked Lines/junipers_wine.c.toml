@@ -1,4 +1,4 @@
-[juniper_wine]
+[jb_juniper_wine]
 refresh = "2m"
 requires = [
 	{ npc = "valen" },
@@ -14,11 +14,11 @@ portrait = "think_smile"
 local = "Juniper has a rather remarkable taste in wine."
 next = "1"
 
-[juniper_wine.1]
+[jb_juniper_wine.1]
 portrait = "happy"
 local = "It was kind of her to share that witchvine merlot."
 next = "2"
 
-[juniper_wine.2]
+[jb_juniper_wine.2]
 portrait = "think_blush"
 local = "I suppose I should thank her properly sometime."

@@ -1,0 +1,29 @@
+[jb_junipers_mother]
+refresh = "1y"
+requires = [
+	{ npc = "juniper" },
+    { val_juni_lvl = 8 },
+    { juniper_heart_level = 8, comparator = ">="}
+]
+portrait = "think"
+local = "My mother was a witch, too, you know. From a long line of witches."
+next = "1"
+
+[jb_junipers_mother.1]
+portrait = "unimpressed"
+local = "There was always so much talk about legacy, bloodlines, and preserving the coven's traditions."
+next = "2"
+
+[jb_junipers_mother.2]
+portrait = "sincere_special"
+local = "I don't recall anyone ever asking what sort of life I actually wanted for myself."
+next = "3"
+
+[jb_junipers_mother.3]
+portrait = "think_special"
+local = "A doctor and a farmer? Hardly the grand magical legacy they had in mind, I'm sure."
+next = "4"
+
+[jb_junipers_mother.4]
+portrait = "happy_blush"
+local = "I suppose that's one tradition I'll happily start myself."

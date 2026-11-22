@@ -1,0 +1,36 @@
+[jb_juniper_player_drink]
+refresh = "2m"
+requires = [
+	{ npc = "valen" },
+	{ val_juni_lvl = 6, comparator = ">=" },
+	{ juniper_heart_level = 8, comparator = ">="}
+]
+portrait = "happy"
+local = "I offered to share a bottle of wine with Juniper one of these weekends."
+next = "1"
+
+[jb_juniper_player_drink.1]
+portrait = "happy_blush"
+local = "I'd be glad to have you there, too."
+
+[jb_juniper_concerned]
+refresh = "2m"
+requires = [
+	{ npc = "valen" },
+	{ val_juni_lvl = 8},
+	{ valen_heart_level = 8, comparator = ">="}
+]
+portrait = "flustered"
+local = "Juni keeps telling me I need to take a break."
+next = "1"
+
+[jb_juniper_concerned.1]
+portrait = "disappointed"
+local = "Don't tell me you agree with her..." 
+next = "2"
+
+[jb_juniper_concerned.2]
+portrait = "yikes"
+effect = "sigh"
+local = "Fine, I suppose I could take a visit to the bathhouse later..." 
+

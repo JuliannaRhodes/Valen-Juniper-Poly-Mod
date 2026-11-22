@@ -1,0 +1,64 @@
+[borrowing_things]
+refresh = "3m"
+requires = [
+    { npc = "juniper" },
+]
+portrait = "sly"
+local = "Valen has a rather lovely collection of herbs and tools. I've borrowed a few things here and there."
+next = "1"
+
+[borrowing_things.1]
+portrait = "happy"
+local = "I'm fairly certain I've returned most of them."
+next = "2"
+
+[borrowing_things.2]
+portrait = "closed_eyes"
+local = "Though I suppose she could always come find me if she's missing anything."
+
+
+[borrowing_clothes]
+refresh = "3m"
+requires = [
+    { npc = "juniper" },
+    { val_juni_lvl = 8 },
+    { any = [{ season = "fall" }, { season = "winter" }] },
+]
+portrait = "smirk"
+local = "Valen insisted I borrow one of her coats the other day."
+next = [
+    { target = "1", requires = [{ season = "fall" }] },
+    { target = "2", requires = [] },
+]
+
+[jb_juniper_borrowing_clothes.1]
+portrait = "angry_blush"
+local = "Apparently, she thought my outfit was unsuitable for a little autumn stroll."
+next = "3"
+
+[jb_juniper_borrowing_clothes.2]
+portrait = "angry_blush"
+local = "Apparently, she thought my outfit was unsuitable for a winter walk."
+next = "3"
+
+[jb_juniper_borrowing_clothes.3]
+portrait = "annoyed"
+effect = "sigh"
+local = "She wouldn't stop fussing until I put it on. Honestly, you'd think I was made of glass."
+next = [
+    { target = "4", requires = [{ valen_heart_level = 8, comparator = ">=" }, { juniper_heart_level = 8, comparator = ">=" }] },
+    { target = "6", requires = [] },
+]
+
+[jb_juniper_borrowing_clothes.4]
+portrait = "happy_blush"
+local = "Although... I must admit, it was rather nice having her fuss over me."
+next = "5"
+
+[jb_juniper_borrowing_clothes.5]
+portrait = "flirt_wink"
+local = "And her coat would look rather fetching on me, don't you think?"
+
+[jb_juniper_borrowing_clothes.6]
+portrait = "happy_blush"
+local = "I suppose I can't complain. It was a rather nice coat, after all."

@@ -81,8 +81,8 @@
         },
         "water_mint1" : {
             "position": [
-                481,
-                1913
+                465,
+                1609
             ],
             "point_type": "prop",
             "direction": 1,
@@ -134,14 +134,14 @@
         },
         "vjp2h_ari_foraging2": {
             "position": [
-                455,
+                575,
                 972
             ],
             "point_type": "default"
         },       
         "vjp2h_valen_foraging3": {
             "position": [
-                478,
+                595,
                 972
             ],
             "point_type": "default"
@@ -162,7 +162,7 @@
         },
         "vjp2h_juniper_foraging1": {
             "position": [
-                240,
+                235,
                 1487
             ],
             "point_type": "default"
@@ -176,14 +176,14 @@
         },
         "vjp2h_juniper_foraging2": {
             "position": [
-                420,
+                460,
                 1572
             ],
             "point_type": "default"
         },
         "vjp2h_juniper_foraging3": {
             "position": [
-                350,
+                455,
                 1572
             ],
             "point_type": "default"
@@ -204,7 +204,7 @@
         },
         "vjp2h_ari_foraging3": {
             "position": [
-                435,
+                433,
                 1572
             ],
             "point_type": "default"
@@ -212,7 +212,7 @@
         "vjp2h_juniper_water": {
             "position": [
                 470,
-                1626
+                1595
             ],
             "point_type": "default"
         },

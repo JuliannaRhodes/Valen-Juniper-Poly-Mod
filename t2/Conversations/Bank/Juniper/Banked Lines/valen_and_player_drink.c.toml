@@ -1,0 +1,29 @@
+[jb_valen_player_drink]
+refresh = "2m"
+requires = [
+	{ npc = "valen" },
+	{ val_juni_lvl = 6, comparator = ">=" },
+	{ juniper_heart_level = 8, comparator = ">="}
+]
+portrait = "happy_blush"
+local = "Valen mentioned the three of us might share a bottle of wine one of these weekends."
+next = "1"
+
+[jb_valen_player_drink.1]
+portrait = "flirty_wink"
+local = "I certainly wouldn't say no. I think we could all use an evening being a little less responsibile." 
+
+[jb_valen_stress_drink]
+refresh = "2m"
+requires = [
+	{ npc = "valen" },
+	{ val_juni_lvl = 8},
+	{ juniper_heart_level = 8, comparator = ">="}
+]
+portrait = "neutral_blush"
+local = "I've been trying to convince our nerd that she should to spend an evening relaxing at the bathhouse with us instead of burying herself in work."
+next = "1"
+
+[jb_valen_stress_drink.1]
+portrait = "flirty_wink"
+local = "Some wine, candles, aromatherapy." 

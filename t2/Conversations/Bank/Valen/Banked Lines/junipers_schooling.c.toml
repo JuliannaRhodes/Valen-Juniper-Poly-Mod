@@ -1,4 +1,4 @@
-[juniper_schooling]
+[jb_juniper_schooling]
 refresh = "1y"
 requires = [
 	{ npc = "valen" },
@@ -11,16 +11,16 @@ next =  [
 	{ target = "1", requires = [] },
 ]
 
-[juniper_schooling.1]
+[jb_juniper_schooling.1]
 portrait = "think"
 local = "I think Juniper may be the only one in town that's gone to school."
 
-[juniper_schooling.vj8h]
+[jb_juniper_schooling.vj8h]
 portrait = "think_blush"
 local = "Juniper and I have that in common at least. It's quite respectable."
 next = "vj8h_1"
 
-[juniper_schooling.vj8h_1]
+[jb_juniper_schooling.vj8h_1]
 portrait = "happy_blush"
 effect = "sweat"
 local = "Don't tell her I said that."

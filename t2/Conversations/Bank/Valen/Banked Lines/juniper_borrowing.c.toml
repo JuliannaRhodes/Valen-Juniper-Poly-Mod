@@ -1,4 +1,4 @@
-[juniper_borrowing]
+[jb_juniper_borrowing]
 refresh = "3m"
 requires = [
 	{ npc = "valen" },
@@ -7,16 +7,16 @@ portrait = "think"
 local = "Juniper has borrowed a few things from me since moving in."
 next = "1"
 
-[juniper_borrowing.1]
+[jb_jb_juniper_borrowing.1]
 portrait = "yikes"
 local = "I believe I've received most of them back."
 next = "2"
 
-[juniper_borrowing.2]
+[jb_juniper_borrowing.2]
 portrait = "ugh"
 local = "Though I suspect I'll have to visit her myself if I want the rest."
 
-[juniper_borrowing_clothes]
+[jb_juniper_borrowing_clothes]
 refresh = "3m"
 requires = [
 	{ npc = "valen" },
@@ -30,17 +30,17 @@ next = [
 	{ target = "2", requires = [] },
 ]
 
-[juniper_borrowing_clothes.1]
+[jb_juniper_borrowing_clothes.1]
 portrait = "disappointed"
 local = "Apparently, she thought her attire was perfectly fine for a walk in the middle of autumn."
 next = "3"
 
-[juniper_borrowing_clothes.2]
+[jb_juniper_borrowing_clothes.2]
 portrait = "disappointed"
 local = "Apparently, she thought her attire was perfectly fine for a walk in the middle of winter."
 next = "3"
 
-[juniper_borrowing_clothes.3]
+[jb_juniper_borrowing_clothes.3]
 portrait = "flustered"
 local = "I had to practically force her to take it. Honestly, I don't know how she manages to forget the weather exists."
 next = [
@@ -48,15 +48,15 @@ next = [
 	{ target = "6", requires = [] },
 ]
 
-[juniper_borrowing_clothes.4]
+[jb_juniper_borrowing_clothes.4]
 portrait = "raised_eyebrow_blush"
 local = "Though I have to admit...the color rather suited her."
 next = "5"
 
-[juniper_borrowing_clothes.5]
+[jb_juniper_borrowing_clothes.5]
 portrait = "disappointed"
 local = "Perhaps you could talk some sense into our dear sorceress before she gets hypothermia?"
 
-[juniper_borrowing_clothes.6]
+[jb_juniper_borrowing_clothes.6]
 portrait = "raised_eyebrow_blush"
 local = "Though I have to admit...the color rather suited her."

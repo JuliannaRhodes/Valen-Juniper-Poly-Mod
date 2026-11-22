@@ -1,0 +1,54 @@
+[jb_ari_birthday_juniper_spouse]
+priority = "max"
+refresh = "3m"
+requires = [
+	{ npc = "juniper" },
+	{ juniper_is_spouse = true },
+	{ is_ari_birthday = true },
+	{ juniper_birthday_gate = false },
+	{  },
+	{  },
+	{  },
+	{  },
+	{  }
+]
+writes = [{ juniper_birthday_gate = true, expires = "3m" }]
+actions = [
+	{ bark = { bark = "heart", npc = "juniper" } },
+	{ item = "moon_fruit_cake" }
+]
+portrait = "happy_blush"
+local = "Happy Birthday, [jb_ari]!"
+next = "1"
+
+[jb_ari_birthday_juniper_spouse.1]
+portrait = "neutral"
+local = "I had Darcy make you an absolutely scrumptious =Moon Fruit Cake= to celebrate."
+next = [
+    { target = "vj8h", requires = [{valen_juniper_hearts = "eight_hearts"}, { juniper_heart_level = 8, comparator = ">=" },
+    { juniper_heart_level = 10, comparator = "<" },] },
+    { target = "2", requires = [] }
+]
+
+[jb_ari_birthday_juniper_spouse.2]
+portrait = "neutral_blush"
+local = "Let's make this a birthday to remember!"
+
+[jb_ari_birthday_juniper_spouse.vj8h]
+portrait = "flirt_wink"
+local = "I was thinking we could celebrate together. You, me, and our favorite doctor, of course."
+next = "vj8h_1"
+
+[jb_ari_birthday_juniper_spouse.vj8h_1]
+portrait = "flirt_wink"
+local = "Valen said she'd take care of dinner for us."
+next = "vj8h_2"
+
+[jb_ari_birthday_juniper_spouse.vj8h_2]
+portrait = "blush"
+local = "Though I've made a few arrangements of my own."
+next = "vj8h_3"
+
+[jb_ari_birthday_juniper_spouse.vj8h_3]
+portrait = "flirty_wink"
+local = "Oh, no... Valen doesn't know about it yet. Where's the fun in that?"
