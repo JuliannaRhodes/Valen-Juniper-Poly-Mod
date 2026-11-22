@@ -1,4 +1,4 @@
-[borrowing_things]
+[jb_borrowing_valens_things]
 refresh = "3m"
 requires = [
     { npc = "juniper" },
@@ -7,17 +7,17 @@ portrait = "sly"
 local = "Valen has a rather lovely collection of herbs and tools. I've borrowed a few things here and there."
 next = "1"
 
-[borrowing_things.1]
+[jb_borrowing_valens_things.1]
 portrait = "happy"
 local = "I'm fairly certain I've returned most of them."
 next = "2"
 
-[borrowing_things.2]
+[jb_borrowing_valens_things.2]
 portrait = "closed_eyes"
 local = "Though I suppose she could always come find me if she's missing anything."
 
 
-[borrowing_clothes]
+[jb_borrowing_valens_clothes]
 refresh = "3m"
 requires = [
     { npc = "juniper" },
@@ -31,34 +31,39 @@ next = [
     { target = "2", requires = [] },
 ]
 
-[jb_juniper_borrowing_clothes.1]
+[jb_borrowing_valens_clothes.1]
 portrait = "angry_blush"
 local = "Apparently, she thought my outfit was unsuitable for a little autumn stroll."
 next = "3"
 
-[jb_juniper_borrowing_clothes.2]
+[jb_borrowing_valens_clothes.2]
 portrait = "angry_blush"
-local = "Apparently, she thought my outfit was unsuitable for a winter walk."
+local = "Apparently, she thought my outfit was unsuitable for a winter walk. That woman doesn't understand peak fashion."
 next = "3"
 
-[jb_juniper_borrowing_clothes.3]
+[jb_borrowing_valens_clothes.3]
 portrait = "annoyed"
 effect = "sigh"
-local = "She wouldn't stop fussing until I put it on. Honestly, you'd think I was made of glass."
+local = "She wouldn't stop arguing until I put it on. Honestly, you'd think I was made of glass."
 next = [
     { target = "4", requires = [{ valen_heart_level = 8, comparator = ">=" }, { juniper_heart_level = 8, comparator = ">=" }] },
     { target = "6", requires = [] },
 ]
 
-[jb_juniper_borrowing_clothes.4]
+[jb_borrowing_valens_clothes.4]
 portrait = "happy_blush"
 local = "Although... I must admit, it was rather nice having her fuss over me."
 next = "5"
 
-[jb_juniper_borrowing_clothes.5]
-portrait = "flirt_wink"
-local = "And her coat would look rather fetching on me, don't you think?"
+[jb_borrowing_valens_clothes.5]
+portrait = "neutral_blush"
+local = "And her coat looked rather fetching on me. What do you think? Would you have liked seeing me in it?"
+next = "6"
 
-[jb_juniper_borrowing_clothes.6]
+[jb_borrowing_valens_clothes.6]
+portrait = "flirt_wink"
+local = "Now that I think about it...you might look even better in it."
+
+[jb_borrowing_valens_clothes.7]
 portrait = "happy_blush"
 local = "I suppose I can't complain. It was a rather nice coat, after all."
