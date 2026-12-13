@@ -18,7 +18,7 @@ actions = [
 	{ item = "sushi_platter" },
 ]
 portrait = "happy_blush"
-local = "Happy Birthday, [jb_ari]!"
+local = "Happy Birthday, [ari]!"
 next = "1"
 
 [jb_ari_birthday_valen_spouse.1]

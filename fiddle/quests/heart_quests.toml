@@ -5,4 +5,4 @@ description = "Valen asked me to meet her and Juniper at the Eastern Forest to g
 
 	[[foraging_with_friends.stages]]
 		objective_description = "Meet Valen at the Eastern Forest."
-		queries = [{ cutscene = "valen_juniper_poly_two_hearts", location = "eastern_road" }]
+		queries = [{ cutscene = "jb_valen_juniper_poly_two_hearts", location = "eastern_road" }]

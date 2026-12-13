@@ -35,7 +35,7 @@
             ],
             "point_type": "prop",
             "direction": 1,
-            "prop_name": "vjp2h_basket_1"
+            "prop_name": "jb_vjp2h_basket_1"
         },
         "vjp2h_ari_start": {
             "position": [
@@ -86,7 +86,7 @@
             ],
             "point_type": "prop",
             "direction": 1,
-            "prop_name": "vjp2h_water_mint"
+            "prop_name": "jb_vjp2h_water_mint"
         },
         "vjp2h_valen_foraging1": {
             "position": [
@@ -123,7 +123,7 @@
             ],
             "point_type": "prop",
             "direction": 1,
-            "prop_name": "vjp2h_basket_1"
+            "prop_name": "jb_vjp2h_basket_1"
         },
         "vjp2h_valen_foraging2": {
             "position": [

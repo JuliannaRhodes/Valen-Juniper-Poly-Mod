@@ -137,7 +137,7 @@ sim {
         walk(juniper, vjp2h_juniper_exit);
     }
     {
-        wait(7);
+        wait(5.5);
         fade_out(2);
     }
     }
@@ -286,20 +286,24 @@ next_line(); //22
 sim {
     {
         next_line(); //23
-        pan_camera(2, vjp2h_camera4);
-        walk(valen, vjp2h_valen_foraging4);
-        wait(1.5);
-        close_textbox();
+
     }
     {
-        wait(2.5);
+        wait(4);
         face(juniper, south);
     }
     {
-        wait(1);
+        wait(3);
         free bark_speech(ari, sweat_drop);
         wait(1);
         walk(ari, vjp2h_ari_foraging3);
+    }
+    {
+        wait(2);
+        walk(valen, vjp2h_valen_foraging4);
+        pan_camera(2, vjp2h_camera4);
+        wait(1.5);
+        close_textbox();
     }
     }
 
@@ -313,10 +317,11 @@ next_line(); //28
 next_line(); //29
 wait(1);
 close_textbox();
-fade_out(1);
+fade_out(0.5);
 
 place_actor(juniper, south, vjp2h_juniper_water);
 animate(juniper, accident);
+wait(0.5);
 
 fade_in(2.0);
 wait(1.5);
@@ -354,3 +359,5 @@ next_line(); // 42
 next_line(); // 43
 next_line(); // 44
 next_line(); // 45
+
+fade_out(1);

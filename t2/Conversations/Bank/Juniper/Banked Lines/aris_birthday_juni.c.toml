@@ -18,7 +18,7 @@ actions = [
 	{ item = "moon_fruit_cake" }
 ]
 portrait = "happy_blush"
-local = "Happy Birthday, [jb_ari]!"
+local = "Happy Birthday, [ari]!"
 next = "1"
 
 [jb_ari_birthday_juniper_spouse.1]
@@ -35,12 +35,12 @@ portrait = "neutral_blush"
 local = "Let's make this a birthday to remember!"
 
 [jb_ari_birthday_juniper_spouse.vj8h]
-portrait = "flirt_wink"
+portrait = "flirty_wink"
 local = "I was thinking we could celebrate together. You, me, and our favorite doctor, of course."
 next = "vj8h_1"
 
 [jb_ari_birthday_juniper_spouse.vj8h_1]
-portrait = "flirt_wink"
+portrait = "flirty_wink"
 local = "Valen said she'd take care of dinner for us."
 next = "vj8h_2"
 
