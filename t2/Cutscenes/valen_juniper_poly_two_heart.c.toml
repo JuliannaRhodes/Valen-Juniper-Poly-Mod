@@ -183,6 +183,7 @@ speaker = "juniper"
 portrait = "shocked"
 effect = "shock"
 local = "Ah—!"
+next = "30"
 
 [jb_valen_juniper_poly_two_hearts.30]
 speaker = "valen"
@@ -236,7 +237,7 @@ next = "38"
 [jb_valen_juniper_poly_two_hearts.38]
 speaker = "juniper"
 portrait = "sly"
-local = "Although... I do think someone else should to join us."
+local = "Although... I do think someone else should join us."
 next = "39"
 
 [jb_valen_juniper_poly_two_hearts.39]
