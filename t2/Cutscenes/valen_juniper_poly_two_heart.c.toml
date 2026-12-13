@@ -208,76 +208,76 @@ portrait = "embarrassed"
 local = "Careful!"
 next = "34"
 
-[jb_valen_juniper_poly_two_hearts.36]
+[jb_valen_juniper_poly_two_hearts.34]
 speaker = "valen"
 portrait = "shocked"
 effect = "shock"
 local = "Oh!"
-next = "37"
+next = "35"
 
-[jb_valen_juniper_poly_two_hearts.37]
+[jb_valen_juniper_poly_two_hearts.35]
 speaker = "juniper"
 portrait = "annoyed"
 local = "Well. This is hardly how I intended to spend my afternoon."
-next = "38"
+next = "36"
 
-[jb_valen_juniper_poly_two_hearts.38]
+[jb_valen_juniper_poly_two_hearts.36]
 speaker = "valen"
 portrait = "annoyed"
 local = "Could've fooled me. This is entirely your fault."
-next = "39" 
+next = "37" 
 
-[jb_valen_juniper_poly_two_hearts.39]
+[jb_valen_juniper_poly_two_hearts.37]
 speaker = "juniper"
 portrait = "sly"
 local = "Oh please. It's called an accident."
-next = "40"
+next = "38"
 
-[jb_valen_juniper_poly_two_hearts.40]
+[jb_valen_juniper_poly_two_hearts.38]
 speaker = "juniper"
 portrait = "sly"
 local = "Although... I do think someone else should to join us."
-next = "41"
+next = "39"
 
-[jb_valen_juniper_poly_two_hearts.41]
+[jb_valen_juniper_poly_two_hearts.39]
 speaker = "valen"
 portrait = "annoyance"
 local = "Juniper, don't you dare."
-next = "42"
+next = "40"
 
-[jb_valen_juniper_poly_two_hearts.43]
+[jb_valen_juniper_poly_two_hearts.40]
 speaker = "valen"
 portrait = "shocked"
 effect = "shock"
 local = "Juniper!"
-next = "44"
+next = "41"
 
-[jb_valen_juniper_poly_two_hearts.44]
+[jb_valen_juniper_poly_two_hearts.41]
 speaker = "juniper"
 portrait = "laughing"
 local = "Oh, you should see your face [Ari]."
-next = "45"
+next = "42"
 
-[jb_valen_juniper_poly_two_hearts.45]
+[jb_valen_juniper_poly_two_hearts.42]
 speaker = "valen"
 portrait = "annoyance"
 local = "You got me too!"
-next = "46"
+next = "43"
 
-[jb_valen_juniper_poly_two_hearts.46]
+[jb_valen_juniper_poly_two_hearts.43]
 speaker = "juniper"
 portrait = "shocked"
 effect = "shock"
 local = "Wait—Valen!"
-next = "47"
+next = "44"
 
-[jb_valen_juniper_poly_two_hearts.47]
+[jb_valen_juniper_poly_two_hearts.44]
 speaker = "valen"
 portrait = "happy"
 local = "There. Now we're even."
-next = "48"
+next = "45"
 
-[jb_valen_juniper_poly_two_hearts.48]
+[jb_valen_juniper_poly_two_hearts.45]
 speaker = "juniper"
 portrait = "annoyed"
 local = "Oh, you're going to regret that!"

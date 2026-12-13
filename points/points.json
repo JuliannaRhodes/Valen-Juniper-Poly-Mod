@@ -222,6 +222,13 @@
                 1650
             ],
             "point_type": "camera"
+        },
+        "vjp2h_valen_water": {
+            "position": [
+                450,
+                1595
+            ],
+            "point_type": "default"
         }
         
     }

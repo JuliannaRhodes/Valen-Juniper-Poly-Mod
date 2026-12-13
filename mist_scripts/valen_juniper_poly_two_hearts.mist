@@ -321,4 +321,36 @@ animate(juniper, accident);
 fade_in(2.0);
 wait(1.5);
 
-wait(7);
+wait(1);
+
+next_line(); //30
+next_line(); //31
+next_line(); //32
+next_line(); //33
+free bark_speech(ari, exclamation_mark);
+free bark_speech(juniper, exclamation_mark);
+next_line(); //34
+
+wait(1);
+close_textbox();
+fade_out(1);
+
+place_actor(valen, south, vjp2h_juniper_water);
+animate(valen, accident);
+
+fade_in(2.0);
+wait(1.5);
+
+next_line(); //35
+next_line(); // 36
+next_line(); // 37
+next_line(); // 38
+next_line(); // 39
+free bark_speech(ari, exclamation_mark);
+free bark_speech(valen, exclamation_mark);
+next_line(); // 40
+next_line(); // 41
+next_line(); // 42
+next_line(); // 43
+next_line(); // 44
+next_line(); // 45
