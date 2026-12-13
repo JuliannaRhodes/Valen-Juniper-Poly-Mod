@@ -335,7 +335,7 @@ wait(1);
 close_textbox();
 fade_out(1);
 
-place_actor(valen, south, vjp2h_juniper_water);
+place_actor(valen, south, vjp2h_valen_water);
 animate(valen, accident);
 
 fade_in(2.0);

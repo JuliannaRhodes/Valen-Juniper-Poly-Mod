@@ -192,25 +192,25 @@ next = "31"
 
 [jb_valen_juniper_poly_two_hearts.31]
 speaker = "juniper"
-portrait = "annoyed"
+portrait = "angry_blush"
 local = "Oh, do be quiet and help me out!"
 next = "32"
 
 [jb_valen_juniper_poly_two_hearts.32]
 speaker = "valen"
-portrait = "happy"
+portrait = "ugh"
 local = "If it'll get you to stop your shouting. Here, take my hand."
 next = "33"
 
 [jb_valen_juniper_poly_two_hearts.33]
 speaker = "juniper"
-portrait = "embarrassed"
+portrait = "mad"
 local = "Careful!"
 next = "34"
 
 [jb_valen_juniper_poly_two_hearts.34]
 speaker = "valen"
-portrait = "shocked"
+portrait = "panic"
 effect = "shock"
 local = "Oh!"
 next = "35"
@@ -223,13 +223,13 @@ next = "36"
 
 [jb_valen_juniper_poly_two_hearts.36]
 speaker = "valen"
-portrait = "annoyed"
+portrait = "flustered"
 local = "Could've fooled me. This is entirely your fault."
 next = "37" 
 
 [jb_valen_juniper_poly_two_hearts.37]
 speaker = "juniper"
-portrait = "sly"
+portrait = "snide"
 local = "Oh please. It's called an accident."
 next = "38"
 
@@ -241,43 +241,43 @@ next = "39"
 
 [jb_valen_juniper_poly_two_hearts.39]
 speaker = "valen"
-portrait = "annoyance"
+portrait = "mad"
 local = "Juniper, don't you dare."
 next = "40"
 
 [jb_valen_juniper_poly_two_hearts.40]
 speaker = "valen"
-portrait = "shocked"
+portrait = "panic"
 effect = "shock"
 local = "Juniper!"
 next = "41"
 
 [jb_valen_juniper_poly_two_hearts.41]
 speaker = "juniper"
-portrait = "laughing"
-local = "Oh, you should see your face [Ari]."
+portrait = "wild_laugh"
+local = "O HO HO HO HO, you should see your face [Ari]!"
 next = "42"
 
 [jb_valen_juniper_poly_two_hearts.42]
 speaker = "valen"
-portrait = "annoyance"
+portrait = "mad"
 local = "You got me too!"
 next = "43"
 
 [jb_valen_juniper_poly_two_hearts.43]
 speaker = "juniper"
-portrait = "shocked"
+portrait = "wild_laugh"
 effect = "shock"
-local = "Wait—Valen!"
+local = "Wait! Valen I'm sorr- ACK!"
 next = "44"
 
 [jb_valen_juniper_poly_two_hearts.44]
 speaker = "valen"
-portrait = "happy"
+portrait = "raised_eyebrow"
 local = "There. Now we're even."
 next = "45"
 
 [jb_valen_juniper_poly_two_hearts.45]
 speaker = "juniper"
-portrait = "annoyed"
+portrait = "annoyed_special"
 local = "Oh, you're going to regret that!"
