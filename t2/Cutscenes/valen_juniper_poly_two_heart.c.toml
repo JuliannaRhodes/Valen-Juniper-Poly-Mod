@@ -9,13 +9,13 @@ next = "1"
 [jb_valen_juniper_poly_two_hearts.1]
 speaker = "valen"
 portrait = "mad"
-local = "We're gathering herbs, Juniper. Not embarking on some expedition to a forgotten temple."
+local = "We're gathering herbs, Juniper. Please."
 next = "2"
 
 [jb_valen_juniper_poly_two_hearts.2]
 speaker = "juniper"
 portrait = "snide"
-local = "You say that as though they must be mutually exclusive."
+local = "Witch Queen forbid we do anything a little out of the ordinary."
 next = "3"
 
 [jb_valen_juniper_poly_two_hearts.3]
@@ -41,7 +41,7 @@ next = "6"
 [jb_valen_juniper_poly_two_hearts.6]
 speaker = "valen"
 portrait = "think"
-local = "I just think there's nothing wrong with a little predictability."
+local = "I just don't see why we need to make this more complicated than it has to be."
 next = "7"
 
 [jb_valen_juniper_poly_two_hearts.7]
@@ -53,13 +53,13 @@ next = "8"
 [jb_valen_juniper_poly_two_hearts.8]
 speaker = "juniper"
 portrait = "closed_eyes"
-local = "You know, they say that predictability is just boredom trying to sound respectable."
+local = "And deprive ourselves of all the interesting things we might find? How dreadfully dull."
 next = "9"
 
 [jb_valen_juniper_poly_two_hearts.9]
 speaker = "valen"
 portrait = "annoyance"
-local = "Right... And recklessness is what people call adventure when they don't have to deal with the consequen-."
+local = "Yes, yes. I'm terribly boring. You've told me hundreds of times. Can we-"
 next = "10"
 
 [jb_valen_juniper_poly_two_hearts.10]
@@ -184,6 +184,100 @@ portrait = "shocked"
 effect = "shock"
 local = "Ah—!"
 
+[jb_valen_juniper_poly_two_hearts.30]
+speaker = "valen"
+portrait = "raised_eyebrow_blush"
+local = "You were saying something about being dramatic?"
+next = "31"
 
+[jb_valen_juniper_poly_two_hearts.31]
+speaker = "juniper"
+portrait = "annoyed"
+local = "Oh, do be quiet and help me out!"
+next = "32"
 
+[jb_valen_juniper_poly_two_hearts.32]
+speaker = "valen"
+portrait = "happy"
+local = "If it'll get you to stop your shouting. Here, take my hand."
+next = "33"
 
+[jb_valen_juniper_poly_two_hearts.33]
+speaker = "juniper"
+portrait = "embarrassed"
+local = "Careful!"
+next = "34"
+
+[jb_valen_juniper_poly_two_hearts.36]
+speaker = "valen"
+portrait = "shocked"
+effect = "shock"
+local = "Oh!"
+next = "37"
+
+[jb_valen_juniper_poly_two_hearts.37]
+speaker = "juniper"
+portrait = "annoyed"
+local = "Well. This is hardly how I intended to spend my afternoon."
+next = "38"
+
+[jb_valen_juniper_poly_two_hearts.38]
+speaker = "valen"
+portrait = "annoyed"
+local = "Could've fooled me. This is entirely your fault."
+next = "39" 
+
+[jb_valen_juniper_poly_two_hearts.39]
+speaker = "juniper"
+portrait = "sly"
+local = "Oh please. It's called an accident."
+next = "40"
+
+[jb_valen_juniper_poly_two_hearts.40]
+speaker = "juniper"
+portrait = "sly"
+local = "Although... I do think someone else should to join us."
+next = "41"
+
+[jb_valen_juniper_poly_two_hearts.41]
+speaker = "valen"
+portrait = "annoyance"
+local = "Juniper, don't you dare."
+next = "42"
+
+[jb_valen_juniper_poly_two_hearts.43]
+speaker = "valen"
+portrait = "shocked"
+effect = "shock"
+local = "Juniper!"
+next = "44"
+
+[jb_valen_juniper_poly_two_hearts.44]
+speaker = "juniper"
+portrait = "laughing"
+local = "Oh, you should see your face [Ari]."
+next = "45"
+
+[jb_valen_juniper_poly_two_hearts.45]
+speaker = "valen"
+portrait = "annoyance"
+local = "You got me too!"
+next = "46"
+
+[jb_valen_juniper_poly_two_hearts.46]
+speaker = "juniper"
+portrait = "shocked"
+effect = "shock"
+local = "Wait—Valen!"
+next = "47"
+
+[jb_valen_juniper_poly_two_hearts.47]
+speaker = "valen"
+portrait = "happy"
+local = "There. Now we're even."
+next = "48"
+
+[jb_valen_juniper_poly_two_hearts.48]
+speaker = "juniper"
+portrait = "annoyed"
+local = "Oh, you're going to regret that!"

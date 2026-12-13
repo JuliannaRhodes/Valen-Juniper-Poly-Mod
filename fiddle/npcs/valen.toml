@@ -6,3 +6,9 @@
 	flirty_wink = ["spring", "summer", "autumn", "winter", "beach"]
 	flustered = ["spring", "summer", "autumn", "winter", "beach"]
 	yikes = ["spring", "summer", "autumn", "winter", "beach"]
+
+[cycles.accident]
+	default_direction = "south"
+	directions = ["south"]
+	outfits = ["spring", "summer", "autumn", "winter"]
+	type = "linear"

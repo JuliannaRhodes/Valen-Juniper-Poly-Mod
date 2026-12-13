@@ -24,7 +24,7 @@ requires = [
     { val_juni_lvl = 8 },
     { any = [{ season = "fall" }, { season = "winter" }] },
 ]
-portrait = "smirk"
+portrait = "think_special"
 local = "Valen insisted I borrow one of her coats the other day."
 next = [
     { target = "1", requires = [{ season = "fall" }] },
@@ -32,18 +32,19 @@ next = [
 ]
 
 [jb_borrowing_valens_clothes.1]
-portrait = "angry_blush"
-local = "Apparently, she thought my outfit was unsuitable for a little autumn stroll."
+portrait = "annoyed"
+effect = "sigh"
+local = "Apparently, she thought my outfit was unsuitable for a little autumn stroll. That woman doesn't understand peak fashion."
 next = "3"
 
 [jb_borrowing_valens_clothes.2]
-portrait = "angry_blush"
+portrait = "annoyed"
+effect = "sigh"
 local = "Apparently, she thought my outfit was unsuitable for a winter walk. That woman doesn't understand peak fashion."
 next = "3"
 
 [jb_borrowing_valens_clothes.3]
-portrait = "annoyed"
-effect = "sigh"
+portrait = "annoyed_special"
 local = "She wouldn't stop arguing until I put it on. Honestly, you'd think I was made of glass."
 next = [
     { target = "4", requires = [{ valen_heart_level = 8, comparator = ">=" }, { juniper_heart_level = 8, comparator = ">=" }] },
@@ -51,19 +52,20 @@ next = [
 ]
 
 [jb_borrowing_valens_clothes.4]
-portrait = "happy_blush"
+portrait = "think_special"
 local = "Although... I must admit, it was rather nice having her fuss over me."
 next = "5"
 
 [jb_borrowing_valens_clothes.5]
-portrait = "neutral_blush"
+portrait = "blush"
 local = "And her coat looked rather fetching on me. What do you think? Would you have liked seeing me in it?"
 next = "6"
 
 [jb_borrowing_valens_clothes.6]
-portrait = "flirt_wink"
+portrait = "flirty_wink"
 local = "Now that I think about it...you might look even better in it."
+next = "7"
 
 [jb_borrowing_valens_clothes.7]
 portrait = "happy_blush"
-local = "I suppose I can't complain. It was a rather nice coat, after all."
+local = "I guess I can't complain. It was a rather nice coat, after all."

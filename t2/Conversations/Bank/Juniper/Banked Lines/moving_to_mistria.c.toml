@@ -1,0 +1,52 @@
+[jb_moving_to_mistria]
+refresh = "3m"
+requires = [
+	{ npc = "juniper" },
+	{ val_juni_lvl = 8 },
+    { valen_heart_level = 8, comparator = ">=" },
+    { juniper_heart_level = 8, comparator = ">=" },
+]
+portrait = "think"
+local = "Before I moved to Mistria, I was so accustomed to seeing unfamiliar faces come and go that I hardly gave them a second thought."
+next = "1"
+
+[jb_moving_to_mistria.1]
+portrait = "sincere_special"
+local = "I suppose I never really stopped to consider the lives happening all around me."
+next = "2"
+
+[jb_moving_to_mistria.2]
+portrait = "think_special"
+local = "But moving out here and getting to know you and Valen has changed that."
+next = "3"
+
+[jb_moving_to_mistria.3]
+portrait = "neutral_blush"
+local = "I suppose you two have made yourselves rather difficult to avoid... Not that I'm complaining."
+
+[jb_moving_with_dozy]
+refresh = "2m"
+requires = [
+	{ npc = "juniper" },
+	{ val_juni_lvl = 8 },
+    { valen_heart_level = 8, comparator = ">=" },
+    { juniper_heart_level = 8, comparator = ">=" },
+]
+portrait = "think"
+local = "You know, for the longest time, it was just be me and Dozy."
+next = "1"
+
+[jb_moving_with_dozy.1]
+portrait = "think_special"
+local = "I'm still getting used to having so many people around who genuinely care about me."
+next = "2"
+
+[jb_moving_with_dozy.2]
+portrait = "laugh_blush"
+local = "Not that I don't enjoy the attention."
+next = "3"
+
+[jb_moving_with_dozy.3]
+portrait = "sly"
+local = "And I suspect Dozy is quite pleased with the arrangement, too. He's certainly enjoying having two more people to spoil him."
+next = "3"

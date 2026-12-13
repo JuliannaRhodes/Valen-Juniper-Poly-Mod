@@ -1,0 +1,44 @@
+[jb_valens_kindness]
+refresh = "3m"
+requires = [
+    { npc = "juniper" },
+    { juniper_zone = "<valen_zone>" },
+    { val_juni_lvl = 8 },
+]
+portrait = "happy_blush"
+local = "Valen has a rather wonderful way of making people feel cared for."
+next = [
+    { target = "1", requires = [{valen_heart_level = 8, comparator = ">="}, {juniper_heart_level = 8, comparator = ">="}] },
+	{ target = "2", requires = [] },
+]
+
+[jb_valens_kindness.1]
+portrait = "think_blush"
+local = "She's always looking after everyone else. I hope she knows we're here to look out for her too."
+
+[jb_valens_kindness.2]
+portrait = "think_blush"
+local = "She's always looking after everyone else. I hope she knows I'm here to look out for her too."
+
+
+[jb_valens_eyes]
+refresh = "3m"
+requires = [
+    { npc = "juniper" },
+    { juniper_zone = "<valen_zone>" },
+    { val_juni_lvl = 6 },
+]
+portrait = "think_blush"
+local = "Have you ever noticed how pretty Valen's eyes are?"
+next = "1"
+
+[jb_valens_eyes.1]
+portrait = "happy_blush"
+effect = "hearts"
+local = "They're rather difficult to look away from, especially when she's smiling."
+next = "2"
+
+[jb_valens_eyes.2]
+portrait = "think_special"
+local = "They remind me water back at the capital."
+
